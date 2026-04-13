@@ -36,8 +36,8 @@ jobs:
       - name: Install Appium
         run: npm install -g appium
 
-      - name: Install UiAutomator2
-        run: appium driver install uiautomator2
+      # - name: Install UiAutomator2
+      #   run: appium driver install uiautomator2
 
       - name: Start up Appium
         run: nohup appium -p 4723 -pa /wd/hub &
