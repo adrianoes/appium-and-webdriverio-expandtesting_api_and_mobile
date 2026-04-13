@@ -1,0 +1,36 @@
+{
+  "name": "appium-and-webdriverio-expandtesting_api_and_mobile",
+  "dependencies": {
+    "appium": "^3.3.0",
+    "appium-doctor": "^1.16.2",
+    "dotenv": "^16.4.7",
+    "supertest": "^7.2.2"
+  },
+  "devDependencies": {
+    "@faker-js/faker": "^10.4.0",
+    "@testing-library/webdriverio": "^3.2.1",
+    "@types/node": "^25.6.0",
+    "@types/supertest": "^6.0.2",
+    "@wdio/appium-service": "^9.27.0",
+    "@wdio/cli": "^9.27.0",
+    "@wdio/globals": "^9.27.0",
+    "@wdio/local-runner": "^9.27.0",
+    "@wdio/mocha-framework": "^9.27.0",
+    "@wdio/visual-service": "^9.2.2",
+    "appium-gestures-plugin": "^5.0.0",
+    "appium-uiautomator2-driver": "^7.1.2",
+    "expect-webdriverio": "^5.6.5",
+    "wdio-json-html-reporter": "^1.5.14",
+    "wdio-wait-for": "^3.1.1"
+  },
+  "scripts": {
+    "wdio": "wdio run ./wdio.conf.ts",
+    "wdio:health": "wdio run ./wdio.conf.ts --spec ./tests/specs/health.e2e.ts",
+    "wdio:users": "wdio run ./wdio.conf.ts --spec ./tests/specs/users.e2e.ts",
+    "wdio:notes": "wdio run ./wdio.conf.ts --spec ./tests/specs/notes.e2e.ts",
+    "wdio:grep": "wdio run ./wdio.conf.ts --mochaOpts.grep",
+    "wdio:positive": "wdio run ./wdio.conf.ts --mochaOpts.grep @positive",
+    "wdio:negative": "wdio run ./wdio.conf.ts --mochaOpts.grep @negative",
+    "report": "node -e \"const{HTMLReportGenerator}=require('wdio-json-html-reporter');new HTMLReportGenerator('./reports/report.html').convertJSONFolderToHTML('./reports')\""
+  }
+}
